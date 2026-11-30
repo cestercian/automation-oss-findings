@@ -23,3 +23,7 @@
 - rtk #5364 is the OpenCode plugin (avoided). #5259 is a design-level security change.
 - temporal sdk-typescript #2668: packaging/peer-deps design, needs maintainer input.
 - n8n issues are team-assigned/in-linear.
+
+## Results
+- salt #70993 (Fixes #70992), base 3007.x, b16ee8ab (verified). Lint/Pre-Commit/16 checks green, rest pending at last check.
+- partiql #2027 (Fixes #1992), base main, 79faa3ac (verified). Agent create said "Resource not accessible by integration" but the PR appeared. No checks yet; fork CI waits on maintainer approval.
